@@ -4,7 +4,14 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            List<string> games = new List<string>
+            {
+                "The Legend of Zelda: Breath of the Wild",
+                "Super Mario Odyssey",
+                "Marvel Rivale",
+                "Hollow Knight",
+                "Celeste",
+            };
         }
     }
 }
